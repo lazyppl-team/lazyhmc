@@ -1,0 +1,16 @@
+# List ONE name per run (not per chain), one per line.
+# Just paste the name of ANY single chain of the run. The script automatically
+# finds all the other chains; they differ only in the number after "id0-"
+# (that number is the chain/seed). Lines starting with # are ignored.
+#
+# Example: this one name finds all 10 NPHMC chains (id0-0 ... id0-9):
+samples_produced/gmm_DCC/gmmDCC_dims1_num_mix5_po_rate9_std1.5_id0-0_paper_nphmc__count2000_eps0.05_leapfrogsteps20_warmup0
+#
+# --- the four lazy runs (json) -- replace with one real chain name each ---
+../samples_produced/gmmDCC/gmmDCC_dims1_num_mix5_po_rate9.0_std1.5_id0-0_lazyHMCmod__count2000_eps5.0e-2_leapfrogsteps20_warmup0
+../samples_produced/gmmDCC/gmmDCC_dims1_num_mix5_po_rate9.0_std1.5_id0-0_lazyHMCOsc__count2000_eps5.0e-2_leapfrogsteps20_warmup0
+../samples_produced/gmmDCC/gmmDCC_dims1_num_mix5_po_rate9.0_std1.5_id0-0_lazyLMH__count40000_p0.5_warmup0
+../samples_produced/gmmDCC/gmmDCC_dims1_num_mix5_po_rate9.0_std1.5_id0-0_lazyNUTS__count2000_eps0.1_leapfrogsteps5_warmup0
+#
+# --- ground-truth file (the importance-sampling reference; no id-seed) ---
+samples_produced/gmm_DCC/gmm_DCC_is_model_info_rate9_dims1_num5_std1p5_1000000

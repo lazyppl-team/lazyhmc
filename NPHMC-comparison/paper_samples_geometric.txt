@@ -1,0 +1,14 @@
+# Geometric distribution experiment: sample files, one run per line.
+# Each entry names a single chain of a run; the remaining chains are loaded
+# automatically (chains of a run differ only in the chain/seed number, the
+# digits right after the first hyphen in the name).
+# There is NO ground-truth file for this experiment: the reference is the
+# analytic Geometric(0.2) distribution.
+
+samples_produced/geom/geometric3_p0.2_-0_paper_nphmc__count1300_eps0.1_leapfrogsteps15_warmup0
+
+../samples_produced/geom/geomLazy_p0.2-9_lazyLMH__count10000_eps0.5_warmup0
+../samples_produced/geom/geomLazy_p0.2-9_lazyHMCOsc__count1300_eps0.1_leapfrogsteps15_warmup0
+../samples_produced/geom/geomLazy_p0.2-9_lazyHMCoriginal__count1300_eps0.1_leapfrogsteps15_warmup0
+../samples_produced/geom/geomLazy_p0.2-9_lazyHMCmod__count1300_eps0.1_leapfrogsteps15_warmup0
+../samples_produced/geom/geomLazy_p0.2-9_lazyNUTS__count1300_eps0.1_leapfrogsteps5_warmup0

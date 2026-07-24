@@ -1,0 +1,15 @@
+# Random walk experiment: sample files, one run per line.
+# Each entry names a single chain of a run; the remaining chains are loaded
+# automatically (chains of a run differ only in the seed number that follows
+# "id<dataset>-"). The final entry is the importance-sampling ground truth,
+# which also provides the importance weights used for its ESS.
+
+samples_produced/walk/walk3_dist_lim10_-0_paper_nphmc__count1300_eps0.1_leapfrogsteps5_warmup100
+
+../samples_produced/walk/walkLazy_dist_lim10.0-0_lazyLMH__count20000_eps0.5_warmup0
+../samples_produced/walk/walkLazy_dist_lim10.0-0_lazyNUTS__count1300_eps0.1_leapfrogsteps5_warmup100
+../samples_produced/walk/walkLazy_dist_lim10.0-0_lazyHMCOsc__count1300_eps0.1_leapfrogsteps5_warmup100
+../samples_produced/walk/walkLazy_dist_lim10.0-0_lazyHMCmod__count1300_eps0.1_leapfrogsteps5_warmup100
+../samples_produced/walk/walkLazy_dist_lim10.0-0_lazyHMCoriginal__count1300_eps0.1_leapfrogsteps5_warmup100
+
+samples_produced/walk/walk_is_distlim_10_1000000

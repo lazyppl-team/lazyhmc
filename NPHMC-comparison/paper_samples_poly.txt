@@ -1,0 +1,13 @@
+# Polynomial regression experiment: sample files, one run per line.
+# Each entry names a single chain of a run; the remaining chains are loaded
+# automatically (chains of a run differ only in the chain/seed number, the
+# digits right after the first hyphen in the name).
+# There is NO ground-truth file: the reference is the analytic true polynomial.
+# The degree histogram shows the first four runs listed below; the
+# posterior-polynomials plot omits NPHMC and lazyHMC1.
+
+samples_produced/poly_reg/polyCont_alpha0.0_coef_std0.5_min_degree1_noise_std0.25_po_rate4.0_true_degree5_id0-0_paper_nphmc__count3000_eps0.005_leapfrogsteps64_warmup0
+
+../samples_produced/poly/poly_po_rate4.0_coefstd0.5_alpha0.0_noisestd0.25_mindeg1_id0-1_lazyLMH__count1000000_p0.5_warmup0
+../samples_produced/poly/poly_po_rate4.0_coefstd0.5_alpha0.0_noisestd0.25_mindeg1_id0-1_lazyHMCmod__count3000_eps5.0e-3_leapfrogsteps64_warmup0
+../samples_produced/poly/poly_po_rate4.0_coefstd0.5_alpha0.0_noisestd0.25_mindeg1_id0-1_lazyNUTS__count3000_eps5.0e-3_leapfrogsteps6_warmup0

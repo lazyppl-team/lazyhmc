@@ -1,0 +1,23 @@
+# Direct Python dependencies for the NP-HMC baseline and the analysis scripts.
+# Versions are pinned to the ARC cluster environment on which the paper's
+# experiments were run (its full `pip freeze` is kept in
+# requirements_freeze.txt as the environment of record). Standard-library modules
+# (os, sys, math, pickle, json, argparse, multiprocessing, itertools, ...) are
+# not listed. Transitive dependencies (e.g. jax/jaxlib for numpyro) are pulled
+# in automatically by pip.
+#
+# Note: on a CPU-only machine you may prefer the CPU build of torch
+#   pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+# to avoid downloading the large CUDA/nvidia-* wheels.
+
+torch==2.10.0          # all models + samplers
+numpy==2.4.1           # NP-HMC sampler + analysis
+scipy==1.17.0          # models (gmm/poly) + importance sampling
+numpyro==0.20.0        # ESS diagnostics, used only by reproduce_walk.py
+pandas==3.0.0          # analysis scripts (reproduce_*.py)
+seaborn==0.13.2        # plotting (reproduce_*.py)
+matplotlib==3.10.8     # plotting (reproduce_*.py)
+plotly==6.5.2          # reproduce_poly.py posterior-curves figure
+kaleido==1.2.0         # plotly static image export (fig.write_image)
+ijson==3.4.0.post0     # streaming-read of large JSON chains (reproduce_*.py)
+tqdm==4.67.2           # NP-HMC sampling progress bar (infer / inferWoTruncInitialExt)

@@ -1,0 +1,99 @@
+name:                lazyppl
+version:             0.2.0.0
+license:             MIT
+author:              "Sam Staton and others"
+maintainer:          "sam.staton@cs.ox.ac.uk"
+copyright:           "2021 Sam Staton and others"
+
+extra-source-files:
+- README.md
+
+# Metadata used when publishing your package
+# synopsis:            Lazy Probabilistic Programming
+# category:            PPL
+
+# To avoid duplicated efforts in documentation and dealing with the
+# complications of embedding Haddock markup inside cabal files, it is
+# common to point users to the README.md file.
+description:         LazyHMC/LazyNUTS samplers on top of LazyPPL — see README.md
+
+dependencies:
+- base >= 4.7 && < 5
+- transformers
+- mtl
+- array
+- vector
+- random
+- statistics
+- math-functions >= 0.3.4.2
+- bytestring
+- cassava
+- gamma
+- log-domain
+- colour
+- containers
+- data-default-class
+- lens
+# - debug
+- monad-extras
+- lazyio
+- spoon
+- Histogram
+- ghc-heap
+- monad-loops
+- matplotlib
+- deepseq
+- aeson
+- bytestring
+- hmatrix
+- erf
+- directory
+- filepath
+
+library:
+  source-dirs: src
+
+executables:
+  gaussianmixturedcc-exe:
+    main:                GaussianMixtureDCC.hs
+    source-dirs:         src
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N1
+    - -main-is GaussianMixtureDCC
+    dependencies:
+    - lazyppl
+
+  walk-exe:
+    main:                Walk.hs
+    source-dirs:         src
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N1
+    - -main-is Walk
+    dependencies:
+    - lazyppl
+
+  geometric-exe:
+    main:                Geometric.hs
+    source-dirs:         src
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N1
+    - -main-is Geometric
+    dependencies:
+    - lazyppl
+
+  poly-exe:
+    main:                Poly.hs
+    source-dirs:         src
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N1
+    - -main-is Poly
+    dependencies:
+    - lazyppl
